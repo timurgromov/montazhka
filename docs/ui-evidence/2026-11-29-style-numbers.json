@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-11-29-style-numbers",
+  "change_kind": "catalog-label",
+  "status": "passed",
+  "requested_visible_change": "Show stable Montazhka numbers on all style cards and app version in header",
+  "expected_visible_delta": "First Styleboard card gains Montazhka №099; header gains v1.0.0; author number remains",
+  "attempt_number": 1,
+  "checked_after_last_edit": true,
+  "candidate_diff_sha256": "69a0ef0270edbc5090e61420c13278aa8f28e8da32135f4d58ce7320b02898df",
+  "served_candidate": {
+    "url": "http://127.0.0.1:4188/?view=style-library",
+    "source_ref": "working tree candidate",
+    "fresh_reload": true
+  },
+  "target": {
+    "surface": "?view=style-library",
+    "state": "initial catalog",
+    "selector_or_slide_id": "lemo-opuscar/caption-news",
+    "action": "open library and inspect first card"
+  },
+  "required_viewports": [
+    "1280x720"
+  ],
+  "observations": [
+    {
+      "viewport": "1280x720",
+      "before_signature": "Caption News; Styleboard №1; header without version",
+      "after_signature": "Caption News; Montazhka №099; Styleboard №1; header v1.0.0",
+      "observed_visible_result": "First card includes stable and author numbers; app header includes v1.0.0",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    }
+  ]
+}
