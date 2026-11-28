@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-11-29-style-instructions",
+  "change_kind": "catalog-dialog",
+  "status": "passed",
+  "requested_visible_change": "Show author instructions in an expandable section",
+  "expected_visible_delta": "The selected card gains an expandable author material section with original text and source",
+  "attempt_number": 1,
+  "checked_after_last_edit": true,
+  "candidate_diff_sha256": "3839bd18669f063894f053afb9f46d5c407c3ea3c4d29eeb0977824880081e56",
+  "served_candidate": {
+    "url": "http://127.0.0.1:4188/?view=style-library&style=claude-video-2%2Fpaper-world",
+    "source_ref": "working tree 1.1.0",
+    "fresh_reload": true
+  },
+  "target": {
+    "surface": "style library",
+    "state": "Cut-paper world dialog",
+    "selector_or_slide_id": "claude-video-2/paper-world",
+    "action": "open author materials"
+  },
+  "required_viewports": [
+    "1280x720"
+  ],
+  "observations": [
+    {
+      "viewport": "1280x720",
+      "before_signature": "v1.0.0; Cut-paper world dialog; author materials section absent",
+      "after_signature": "v1.1.0; Cut-paper world dialog; author materials section opens 3584 characters",
+      "observed_visible_result": "Author guide, source link and license are visible in the expanded section",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    }
+  ]
+}
