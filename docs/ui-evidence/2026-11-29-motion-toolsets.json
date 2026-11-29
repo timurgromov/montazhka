@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-11-29-motion-toolsets",
+  "change_kind": "catalog-tool-proofs",
+  "status": "passed",
+  "requested_visible_change": "Show the tested technique and open the Paper Key clip in each of four motion tool collections.",
+  "expected_visible_delta": "Each collection shows its tested technique and a working link to the shared MP4.",
+  "attempt_number": 1,
+  "checked_after_last_edit": true,
+  "candidate_diff_sha256": "df91aab7849e210e9880c8a7bab888fae6d489fdb3f75c87dde15cf6f1e9e544",
+  "served_candidate": {
+    "url": "http://127.0.0.1:4193/?view=style-library&genre=motion",
+    "source_ref": "Pages build 1.3.0",
+    "fresh_reload": true
+  },
+  "target": {
+    "surface": "style library",
+    "state": "motion collection selected",
+    "selector_or_slide_id": ".catalog-collection",
+    "action": "open each of four motion collections and request the Paper Key clip"
+  },
+  "required_viewports": [
+    "390x844",
+    "1280x720"
+  ],
+  "observations": [
+    {
+      "viewport": "390x844",
+      "before_signature": "Public v1.2.1 collection descriptions and source links, without Paper Key acceptance.",
+      "after_signature": "v1.3.0, four collection descriptions with tested technique and Paper Key link.",
+      "observed_visible_result": "Each link returned video/mp4. The Shotcraft card copied the agent route instruction. No horizontal overflow.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    },
+    {
+      "viewport": "1280x720",
+      "before_signature": "Public v1.2.1 collection descriptions and source links, without Paper Key acceptance.",
+      "after_signature": "v1.3.0, four collection descriptions with tested technique and Paper Key link.",
+      "observed_visible_result": "Each link returned video/mp4. The Shotcraft card copied the agent route instruction. No horizontal overflow.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    }
+  ]
+}
