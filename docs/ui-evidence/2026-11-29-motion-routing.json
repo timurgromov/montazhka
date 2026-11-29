@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-11-29-motion-routing",
+  "change_kind": "catalog-instruction-routing",
+  "status": "passed",
+  "requested_visible_change": "Expose the full instruction index and the new interview, selection, project task and synopsis order.",
+  "expected_visible_delta": "All four complete lists open by default. Copied requests direct the agent to prepare the project TASK.md before the synopsis.",
+  "attempt_number": 1,
+  "checked_after_last_edit": true,
+  "candidate_diff_sha256": "65cc3cc86ab81ed1dee8be7dd1d552e373fe71888060dc0f2041a1f1340688fa",
+  "served_candidate": {
+    "url": "http://127.0.0.1:4196/?view=style-library&genre=motion",
+    "source_ref": "Pages build 1.6.0",
+    "fresh_reload": true
+  },
+  "target": {
+    "surface": "style library",
+    "state": "a motion set selected, instruction results open",
+    "selector_or_slide_id": ".catalog-module-audit",
+    "action": "Open four instruction sets, switch the verified filter, verify proof links and copy Shotcraft №267."
+  },
+  "required_viewports": [
+    "390x844",
+    "1280x720"
+  ],
+  "observations": [
+    {
+      "viewport": "390x844",
+      "before_signature": "1.5.0 used fractions in the result disclosure and copied the fixed two-source workflow.",
+      "after_signature": "1.6.0 opens the full list by default for all four sets and explains that verified actions are a separate status.",
+      "observed_visible_result": "Lists and filters match the registry; proof links serve MP4. The copied №267 request orders the interview, selection, TASK.md and synopsis. No horizontal overflow.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    },
+    {
+      "viewport": "1280x720",
+      "before_signature": "1.5.0 used fractions in the result disclosure and copied the fixed two-source workflow.",
+      "after_signature": "1.6.0 opens the full list by default for all four sets and explains that verified actions are a separate status.",
+      "observed_visible_result": "Lists and filters match the registry; proof links serve MP4. The copied №267 request orders the interview, selection, TASK.md and synopsis. No horizontal overflow.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    }
+  ]
+}
