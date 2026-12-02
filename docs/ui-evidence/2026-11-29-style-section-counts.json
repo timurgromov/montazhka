@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-11-29-style-section-counts",
+  "change_kind": "catalog-section-counts",
+  "status": "passed",
+  "requested_visible_change": "Show numbers of numbered references on all section buttons",
+  "expected_visible_delta": "Three genre buttons show 35, 159, 217 and OPUSCAR shows 98; total unique 452",
+  "attempt_number": 1,
+  "checked_after_last_edit": true,
+  "candidate_diff_sha256": "4e195fff404499def7f3e0364b2a9650206c31e8e2187906ae12f71adac8de13",
+  "served_candidate": {
+    "url": "http://127.0.0.1:4188/?view=style-library",
+    "source_ref": "working tree 1.2.1",
+    "fresh_reload": true
+  },
+  "target": {
+    "surface": "style library",
+    "state": "unfiltered initial state",
+    "selector_or_slide_id": ".catalog-genres",
+    "action": "open library; select each section and show more"
+  },
+  "required_viewports": [
+    "1280x720"
+  ],
+  "observations": [
+    {
+      "viewport": "1280x720",
+      "before_signature": "v1.2.0: 3 genre buttons have names only; OPUSCAR has 98; results show 354",
+      "after_signature": "v1.2.1: genre buttons 35 / 159 / 217; OPUSCAR 98; total 452; 18 of 354 shown",
+      "observed_visible_result": "Each number matches the selected section; show more changes displayed count from 18 to 36",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    }
+  ]
+}

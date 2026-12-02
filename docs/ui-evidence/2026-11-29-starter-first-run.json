@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-11-29-starter-first-run",
+  "change_kind": "starter-onboarding",
+  "status": "passed",
+  "requested_visible_change": "Align setup and workflow with the planning-first order and provide a runnable starter download.",
+  "expected_visible_delta": "Setup describes the first project and downloads the tested ZIP. The workflow shows interview and tool selection before the synopsis.",
+  "attempt_number": 1,
+  "checked_after_last_edit": true,
+  "candidate_diff_sha256": "a0a70d631210acf1dee9a28d6fdfe838ce3991e36bcf807551150464dc029b9e",
+  "served_candidate": {
+    "url": "http://127.0.0.1:4197/?view=setup",
+    "source_ref": "Pages build 1.6.1",
+    "fresh_reload": true
+  },
+  "target": {
+    "surface": "setup and linked architecture",
+    "state": "start a project from the setup page",
+    "selector_or_slide_id": ".setup-hero .guide-hero-link",
+    "action": "Download the ZIP, copy the task and check the third and fourth steps of the workflow."
+  },
+  "required_viewports": [
+    "390x844",
+    "1280x720"
+  ],
+  "observations": [
+    {
+      "viewport": "390x844",
+      "before_signature": "Передать контур / montazhka-claude-starter-v3; Interview and direction before Visual concept.",
+      "after_signature": "Запусти «Монтажку» / montazhka-starter.zip; Interview and tool selection before Synopsis and short preview.",
+      "observed_visible_result": "The download digest matches the tested ZIP. The copied instructions create TASK.md before the synopsis. Setup fits the viewport and the language switch and style library navigation work.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    },
+    {
+      "viewport": "1280x720",
+      "before_signature": "Передать контур / montazhka-claude-starter-v3; Interview and direction before Visual concept.",
+      "after_signature": "Запусти «Монтажку» / montazhka-starter.zip; Interview and tool selection before Synopsis and short preview.",
+      "observed_visible_result": "The download digest matches the tested ZIP. The copied instructions create TASK.md before the synopsis. Setup fits the viewport and the language switch and style library navigation work.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    }
+  ]
+}
