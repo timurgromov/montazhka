@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-11-29-motion-instructions",
+  "change_kind": "catalog-instruction-use",
+  "status": "passed",
+  "requested_visible_change": "Show source instructions independently of ready commands and expose the actual application proof.",
+  "expected_visible_delta": "Full list opens by default in iArt and Shotcraft; two entries have a new applied status and a working video link.",
+  "attempt_number": 1,
+  "checked_after_last_edit": true,
+  "candidate_diff_sha256": "823dc0c7d6b7edf9c3e312d7745e1b00015e06ff4a700524eb16496221f027d9",
+  "served_candidate": {
+    "url": "http://127.0.0.1:4195/?view=style-library&genre=motion",
+    "source_ref": "Pages build 1.5.0",
+    "fresh_reload": true
+  },
+  "target": {
+    "surface": "style library",
+    "state": "iArt and Shotcraft selected, module checks open",
+    "selector_or_slide_id": ".catalog-module-audit",
+    "action": "Open both collections, switch filter, open proof and copy Shotcraft №267."
+  },
+  "required_viewports": [
+    "390x844",
+    "1280x720"
+  ],
+  "observations": [
+    {
+      "viewport": "390x844",
+      "before_signature": "1.4.0 summary counts connected actions, iArt 11/56 and Shotcraft 4/124.",
+      "after_signature": "1.5.0 lists 56 and 124 by default; the tested filter shows 12 and 5, including applied without a render command.",
+      "observed_visible_result": "Both proof links serve MP4. The copied prompt for №267 contains search and scene-engine fallback. No horizontal overflow.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    },
+    {
+      "viewport": "1280x720",
+      "before_signature": "1.4.0 summary counts connected actions, iArt 11/56 and Shotcraft 4/124.",
+      "after_signature": "1.5.0 lists 56 and 124 by default; the tested filter shows 12 and 5, including applied without a render command.",
+      "observed_visible_result": "Both proof links serve MP4. The copied prompt for №267 contains search and scene-engine fallback. No horizontal overflow.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    }
+  ]
+}

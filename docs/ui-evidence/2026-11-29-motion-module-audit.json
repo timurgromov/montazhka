@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-11-29-motion-module-audit",
+  "change_kind": "catalog-module-status",
+  "status": "passed",
+  "requested_visible_change": "Show the exact motion-module check results in the selected style collection.",
+  "expected_visible_delta": "Each of four motion collections has a module disclosure with active selection, full list and source links.",
+  "attempt_number": 1,
+  "checked_after_last_edit": true,
+  "candidate_diff_sha256": "4bd920fba374abc2eb6361109c4b9171730616538689ed860e4f46d2edbfbc78",
+  "served_candidate": {
+    "url": "http://127.0.0.1:4194/?view=style-library&genre=motion",
+    "source_ref": "Pages build 1.4.0",
+    "fresh_reload": true
+  },
+  "target": {
+    "surface": "style library",
+    "state": "motion collection selected",
+    "selector_or_slide_id": ".catalog-module-audit",
+    "action": "Open each result disclosure and switch from available modules to all results."
+  },
+  "required_viewports": [
+    "390x844",
+    "1280x720"
+  ],
+  "observations": [
+    {
+      "viewport": "390x844",
+      "before_signature": "1.3.0 presented source descriptions and the original Paper Key proof.",
+      "after_signature": "1.4.0 presents the disclosure and status counts: motion-skills 11/56, remotion-motion-graphics 10/10, code2video-templates 8/68, video-shotcraft 4/124",
+      "observed_visible_result": "The active subset and all results match the review records. The Remotion proof link serves MP4. No horizontal overflow.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    },
+    {
+      "viewport": "1280x720",
+      "before_signature": "1.3.0 presented source descriptions and the original Paper Key proof.",
+      "after_signature": "1.4.0 presents the disclosure and status counts: motion-skills 11/56, remotion-motion-graphics 10/10, code2video-templates 8/68, video-shotcraft 4/124",
+      "observed_visible_result": "The active subset and all results match the review records. The Remotion proof link serves MP4. No horizontal overflow.",
+      "delta_visible": true,
+      "target_visible": true,
+      "preserved_invariants_passed": true,
+      "console_errors": []
+    }
+  ]
+}
